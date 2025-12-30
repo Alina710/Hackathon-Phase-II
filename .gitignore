@@ -1,3 +1,13 @@
+# Environment files
+.env
+.env.local
+.env*.local
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
 # Python
 __pycache__/
 *.py[cod]
@@ -21,11 +31,16 @@ wheels/
 *.egg
 
 # Virtual environments
-.env
 .venv
-env/
 venv/
+env/
 ENV/
+
+# Node
+node_modules/
+.next/
+out/
+.turbo/
 
 # IDE
 .idea/
@@ -42,3 +57,7 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
