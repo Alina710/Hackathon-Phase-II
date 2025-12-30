@@ -1,10 +1,9 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import { User } from "@/lib/types";
-import { authApi } from "@/lib/auth";
-import { ApiClientError } from "@/lib/api";
-
+import { User } from '../lib/types';
+import { authApi } from '../lib/auth';
+import { ApiClientError } from '../lib/api';
 interface UseAuthReturn {
   user: User | null;
   isLoading: boolean;
